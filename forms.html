@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form Types</title>
+
+    <style>
+        body {
+            background-color: #fdf6e3;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: maroon;
+            padding: 30px;
+        }
+
+        .page-container {
+            border: 3px solid #ff506a;
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: bisque;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px crimson;
+        }
+
+        .form-type {
+            border: 2px solid crimson;
+            padding: 20px;
+            background-color: beige;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        a {
+            color: rgb(233, 122, 137);
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: crimson;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="page-container">
+    <h1>HTML Form Types</h1>
+
+    <div class="form-type">
+        <h2>1. Text Input</h2>
+        <input type="text" placeholder="Enter your name">
+    </div>
+
+    <div class="form-type">
+        <h2>2. Password Input</h2>
+        <input type="password" placeholder="Enter your password">
+    </div>
+
+    <div class="form-type">
+        <h2>3. Radio Buttons</h2>
+        <input type="radio" name="gender" value="Male"> Male<br>
+        <input type="radio" name="gender" value="Female"> Female
+    </div>
+
+    <div class="form-type">
+        <h2>4. Checkboxes</h2>
+        <input type="checkbox" name="hobby" value="Reading"> Reading<br>
+        <input type="checkbox" name="hobby" value="Traveling"> Traveling<br>
+        <input type="checkbox" name="hobby" value="Music"> Music
+    </div>
+
+    <div class="form-type">
+        <h2>5. Submit Button</h2>
+        <input type="submit" value="Submit">
+    </div>
+
+    <div class="form-type">
+        <h2>6. Textarea</h2>
+        <textarea rows="4" cols="50" placeholder="Write your message here..."></textarea>
+    </div>
+
+    <p><a href="index.html">← Back to Home</a></p>
+
+    <footer>
+        <p>&copy; Maryam Website. All rights reserved.</p>
+    </footer>
+</div>
+
+</body>
+</html>
